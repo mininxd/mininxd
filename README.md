@@ -1,3 +1,6 @@
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mininxd&theme=1)](https://git-wrapped.com/profiles/mininxd?theme=1)
+
 ![profile | mininxd](./profile.png)
 
 [![](https://count.getloli.com/get/@:mininxd?theme=rule34)](https://mininxd.vercel.app)
